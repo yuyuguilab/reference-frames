@@ -1,0 +1,137 @@
+{
+ "note": "教师一侧（十二份基准文件）的裁定记录（主会话）。规则与开发机构一侧相同（见 coding/adjudication.json 的规则一至六），另加一条教师一侧专用的说明。只做了一次编码，没有盲重编码；边界格由主会话逐格回原文读过。末列（与模型同一批题）按文件判，不按所选的那一组人判；2026-12-27 按附录 B 的定义改判两格，记在 same_items_changes。",
+ "note_en": "Adjudication record for the teacher's side (twelve benchmark documents; main session). The rules are those of the developer side (rules 1 to 6 in coding/adjudication.json) plus one note specific to this side. The documents were coded once, without blind recoding; every borderline cell was read again in the source by the main session. The last column (same items as models) is judged for the document as a whole, not for the group coded; on 2026-12-27 two entries were regraded under the definition in Appendix B and are recorded under same_items_changes.",
+ "rules": [
+  {
+   "id": "T1",
+   "row": "R5",
+   "zh": "文件把局限或偏差归于这群人的组成、来源、语言、专业水平或报酬方式，并说明它怎样影响所产内容的，R5 记 ✔。只说流程怎样保证质量的，不算。",
+   "en": "R5 is marked when the document attributes a limitation or a bias to the group's composition, source, language, expertise, or payment and says how it affects what the group produced. A statement only about how the process assures quality does not count."
+  }
+ ],
+ "changes": [
+  {
+   "doc_id": "t-healthbench",
+   "row": "R2",
+   "from": "—",
+   "to": "✔",
+   "rule": "A2",
+   "quote": "First, 1,021 physicians expressed interest in working with us by submitting an interest form, which included information on their clinical training, practice, and a sample task.",
+   "loc": "Appendix B, Physician selection",
+   "zh": "附录 B 写明医师是提交意向表后经筛选进入的，属于公开征集。编码员只看了正文第 4.1 节。",
+   "en": "Appendix B states that physicians entered by submitting an interest form and were then selected, which is an open call. The coder had read Section 4.1 only."
+  }
+ ],
+ "reviewed": [
+  {
+   "doc_id": "t-arcprize2024",
+   "row": "R2",
+   "kept": "✔",
+   "rule": "A2",
+   "zh": "转述纽约大学的研究时写明了 Mechanical Turk 平台。",
+   "en": "The report of the NYU study names the Mechanical Turk platform."
+  },
+  {
+   "doc_id": "t-arcprize2024",
+   "row": "R3",
+   "kept": "—",
+   "rule": "A3",
+   "zh": "原文是每题派十名工人，没有写这群人共有多少人。",
+   "en": "The text says that ten workers were assigned to each task; it does not state how many people the group had in total."
+  },
+  {
+   "doc_id": "t-frontiermath",
+   "row": "R5",
+   "kept": "✔",
+   "rule": "T1",
+   "zh": "原文把几类题目问题归于新投稿的作者。",
+   "en": "The text attributes several kinds of problem in submitted questions to authors new to submitting."
+  },
+  {
+   "doc_id": "t-healthbench",
+   "row": "R5",
+   "kept": "✔",
+   "rule": "T1",
+   "zh": "原文讨论了医师之间判断的分歧及其对评分的影响。",
+   "en": "The text discusses disagreement among physicians and its effect on grading."
+  },
+  {
+   "doc_id": "t-metr-horizons",
+   "row": "R5",
+   "kept": "✔",
+   "rule": "T1",
+   "zh": "原文讨论了报酬方式使合同人员提早放弃，以及由此造成的偏差。",
+   "en": "The text discusses how the payment made contractors give up early and the bias that follows."
+  },
+  {
+   "doc_id": "t-metr-horizons",
+   "row": "R2",
+   "kept": "✔",
+   "rule": "A2",
+   "zh": "合同工属于雇佣关系的名称。",
+   "en": "Contractors names a kind of employment."
+  },
+  {
+   "doc_id": "t-swebench-verified",
+   "row": "R5",
+   "kept": "✔",
+   "rule": "T1",
+   "zh": "原文写明标注者事先不一定熟悉相关代码库。",
+   "en": "The text states that the annotators were not necessarily familiar with the relevant codebases beforehand."
+  },
+  {
+   "doc_id": "t-medxpert",
+   "row": "R4",
+   "kept": "✔",
+   "rule": "A4",
+   "zh": "原文写明所得统计量是人类成绩的稳定且有代表性的估计。",
+   "en": "The text states that the resulting statistics are stable and representative estimates of human performance."
+  },
+  {
+   "doc_id": "t-hle",
+   "row": "R2",
+   "kept": "✔",
+   "rule": "A2",
+   "zh": "原文写明靠奖金与共同署名吸引供稿，属于公开征集。",
+   "en": "The text states that a prize pool and co-authorship draw contributions, which is an open call."
+  },
+  {
+   "doc_id": "t-mmmu",
+   "row": "R5",
+   "kept": "—",
+   "rule": "T1",
+   "zh": "“人工采集过程可能带有偏差”说的是出题与标注，不是作答验证集的九十人。",
+   "en": "The statement that the manual curation process may carry biases is about question collection and annotation, not about the ninety students who took the validation set."
+  }
+ ],
+ "same_items_changes": [
+  {
+   "doc_id": "t-healthbench",
+   "from": "是",
+   "to": "部分",
+   "quotes": [
+    "we asked physicians to write responses to HealthBench tasks",
+    "tasks in their area of expertise"
+   ],
+   "loc": "Section 7, Physician-written responses",
+   "zh": "人类基线由医师作答。第 7 节只写请医师就 HealthBench 的题写出回答，并写医师作答的是本专业或自认为胜任的题；文件没有写作答的医师有多少位、共作了多少道题、是哪些题，也没有写他们是不是写题与评分标准的那 262 位医师。按附录 B 的定义，人类成绩只覆盖题集的一部分，记“部分”。前五列所编的是写题与评分标准的 262 位医师。",
+   "en": "The human baseline was written by physicians. Section 7 says only that physicians were asked to write responses to HealthBench tasks, in their area of expertise or where they felt confident; it does not state how many physicians took part, how many tasks, or which tasks, they answered, nor whether they were among the 262 physicians who wrote the tasks and rubrics. Under the definition in Appendix B the human results cover only part of the item set, so the entry is Partly. The first five columns code the 262 physicians who wrote the tasks and rubrics."
+  },
+  {
+   "doc_id": "t-metr-horizons",
+   "from": "是",
+   "to": "部分",
+   "quotes": [
+    "148 of the 169 tasks have human baselines, but we rely on researcher estimates for 21 tasks in HCAST.",
+    "SWAA is baselined by internal employees"
+   ],
+   "loc": "Section 3, human baselines",
+   "zh": "169 道题里 148 道有人类基线，HCAST 的 21 道题靠研究者估计；SWAA 的基线由内部员工完成，前五列所编的外部合同人员不包括这一部分。按附录 B 的定义记“部分”。",
+   "en": "Of the 169 tasks, 148 have human baselines and 21 HCAST tasks rest on researcher estimates; the SWAA baseline was done by internal employees, whom the external contractors coded in the first five columns do not include. Under the definition in Appendix B the entry is Partly."
+  }
+ ],
+ "selection": {
+  "zh": "候选清单 15 份（docs_T.tsv）：取 12 份编码，3 份备选（AIME 相关的 MathArena、SciDocs、LiveCodeBench）没有用到。清单由主会话按报告是否给出人类一侧的成绩或判断、正文是否公开可读来列。",
+  "en": "The candidate list has 15 documents: 12 were coded and 3 reserves (MathArena on AIME, SciDocs, LiveCodeBench) were not used. The list was drawn up by the main session by whether a report gives human scores or judgments and whether its text is publicly readable."
+ }
+}

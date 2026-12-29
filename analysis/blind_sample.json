@@ -1,0 +1,20 @@
+{
+ "seed": 20261225,
+ "sample": [
+  "ai2-olmo2",
+  "meta-llama3",
+  "meta-llama4",
+  "ms-phi3",
+  "ms-phi4",
+  "oai-dalle3",
+  "oai-gpt45",
+  "res-openai-o3mini",
+  "res-openai-sora"
+ ],
+ "mandatory": [
+  "meta-llama2",
+  "meta-llama3herd",
+  "res-ai2-tulu3",
+  "res-qwen25"
+ ]
+}

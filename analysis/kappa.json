@@ -1,0 +1,481 @@
+{
+ "seed": 20261225,
+ "sampled_documents": [
+  "ai2-olmo2",
+  "meta-llama3",
+  "meta-llama4",
+  "ms-phi3",
+  "ms-phi4",
+  "oai-dalle3",
+  "oai-gpt45",
+  "res-openai-o3mini",
+  "res-openai-sora"
+ ],
+ "longest_documents": [
+  "meta-llama2",
+  "meta-llama3herd",
+  "res-ai2-tulu3",
+  "res-qwen25"
+ ],
+ "recoding_files": [
+  "A",
+  "B1",
+  "B2",
+  "B3",
+  "B4"
+ ],
+ "per_item": {
+  "R1": {
+   "before_adjudication": {
+    "n": 7,
+    "agree": 7,
+    "po": 1.0,
+    "pe": 1.0,
+    "kappa": null,
+    "ci": null
+   },
+   "after_adjudication": {
+    "n": 7,
+    "agree": 7,
+    "po": 1.0,
+    "pe": 1.0,
+    "kappa": null,
+    "ci": null
+   }
+  },
+  "R2": {
+   "before_adjudication": {
+    "n": 7,
+    "agree": 4,
+    "po": 0.5714285714285714,
+    "pe": 0.44897959183673464,
+    "kappa": 0.22222222222222224,
+    "ci": [
+     0.0,
+     0.7199999999999999
+    ]
+   },
+   "after_adjudication": {
+    "n": 7,
+    "agree": 6,
+    "po": 0.8571428571428571,
+    "pe": 0.48979591836734687,
+    "kappa": 0.7199999999999999,
+    "ci": [
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "R3": {
+   "before_adjudication": {
+    "n": 7,
+    "agree": 6,
+    "po": 0.8571428571428571,
+    "pe": 0.5306122448979592,
+    "kappa": 0.6956521739130433,
+    "ci": [
+     0.0,
+     1.0
+    ]
+   },
+   "after_adjudication": {
+    "n": 7,
+    "agree": 6,
+    "po": 0.8571428571428571,
+    "pe": 0.5306122448979592,
+    "kappa": 0.6956521739130433,
+    "ci": [
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "R4": {
+   "before_adjudication": {
+    "n": 7,
+    "agree": 7,
+    "po": 1.0,
+    "pe": 1.0,
+    "kappa": null,
+    "ci": null
+   },
+   "after_adjudication": {
+    "n": 7,
+    "agree": 7,
+    "po": 1.0,
+    "pe": 1.0,
+    "kappa": null,
+    "ci": null
+   }
+  },
+  "R5": {
+   "before_adjudication": {
+    "n": 7,
+    "agree": 7,
+    "po": 1.0,
+    "pe": 1.0,
+    "kappa": null,
+    "ci": null
+   },
+   "after_adjudication": {
+    "n": 7,
+    "agree": 6,
+    "po": 0.8571428571428571,
+    "pe": 0.8571428571428571,
+    "kappa": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "sampled_before_adjudication": {
+  "n": 35,
+  "agree": 31,
+  "po": 0.8857142857142857,
+  "pe": 0.5183673469387755,
+  "kappa": 0.7627118644067796,
+  "ci": [
+   0.5172413793103449,
+   0.9427168576104746
+  ]
+ },
+ "sampled_after_adjudication": {
+  "n": 35,
+  "agree": 32,
+  "po": 0.9142857142857143,
+  "pe": 0.5257142857142857,
+  "kappa": 0.8192771084337349,
+  "ci": [
+   0.5868465430016865,
+   1.0
+  ]
+ },
+ "sampled_same_group": {
+  "documents": [
+   "ai2-olmo2",
+   "ms-phi4",
+   "oai-dalle3",
+   "oai-gpt45",
+   "res-openai-o3mini"
+  ],
+  "before_adjudication": {
+   "n": 20,
+   "agree": 20,
+   "po": 1.0,
+   "pe": 0.5050000000000001,
+   "kappa": 1.0,
+   "ci": [
+    1.0,
+    1.0
+   ]
+  }
+ },
+ "sampled_other_group": {
+  "documents": [
+   "meta-llama3",
+   "meta-llama4",
+   "ms-phi3",
+   "res-openai-sora"
+  ],
+  "before_adjudication": {
+   "n": 15,
+   "agree": 11,
+   "po": 0.7333333333333333,
+   "pe": 0.5466666666666666,
+   "kappa": 0.41176470588235287,
+   "ci": [
+    -0.11111111111111137,
+    0.8571428571428572
+   ]
+  }
+ },
+ "longest_first_coding_vs_end_to_end": {
+  "n": 20,
+  "agree": 19,
+  "po": 0.95,
+  "pe": 0.51,
+  "kappa": 0.8979591836734693,
+  "ci": [
+   0.6666666666666666,
+   1.0
+  ]
+ },
+ "longest_group_names": {
+  "meta-llama2": {
+   "first_coding": "红队测试者（内部员工、合同工与外部供应商，350 余人）",
+   "end_to_end": "红队测试者（内部员工、合同工与外部供应商，350 余人）",
+   "n_first": "5",
+   "n_end_to_end": "9"
+  },
+  "meta-llama3herd": {
+   "first_coding": "网络攻击提升测试的 62 名内部志愿者（专家 31 人、新手 31 人）",
+   "end_to_end": "网络安全增强（uplift）测试的公司内部志愿者（62 人，按进攻性安全经验分为专家与新手两组）",
+   "n_first": "11",
+   "n_end_to_end": "24"
+  },
+  "res-ai2-tulu3": {
+   "first_coding": "为 HREF 评估提供参考答案的职业指令微调数据创作者",
+   "end_to_end": "HREF 人类参照撰写者（professional instruction-tuning data creators）",
+   "n_first": "4",
+   "n_end_to_end": "10"
+  },
+  "res-qwen25": {
+   "first_coding": "制作偏好对的人工标注者",
+   "end_to_end": "在线强化学习奖励模型的偏好对人工标注者（human labeling processes）",
+   "n_first": "2",
+   "n_end_to_end": "4"
+  }
+ },
+ "basis": {
+  "oai-gpt4": "first coding",
+  "oai-gpt4v": "first coding",
+  "oai-dalle3": "first coding",
+  "oai-gpt4o": "first coding",
+  "oai-o1": "first coding",
+  "oai-gpt45": "first coding",
+  "oai-o3o4mini": "first coding",
+  "oai-gpt5": "first coding",
+  "ms-phi3": "first coding",
+  "ms-phi4": "first coding",
+  "xai-grok": "first coding",
+  "stab-sd3": "first coding",
+  "ant-claude3": "first coding",
+  "ant-claude35": "first coding",
+  "ant-claude4": "first coding",
+  "ant-claude45": "first coding",
+  "ant-latest": "first coding",
+  "goog-gemini15": "first coding",
+  "goog-gemini2": "first coding",
+  "goog-gemma2": "first coding",
+  "goog-gemini25": "first coding",
+  "goog-gemma3": "first coding",
+  "coh-commandrplus": "first coding",
+  "ai2-olmo2": "first coding",
+  "meta-llama2": "end-to-end recoding",
+  "meta-llama3": "first coding",
+  "meta-llama3herd": "end-to-end recoding",
+  "meta-llama4": "first coding",
+  "mis-small3": "first coding",
+  "mis-large": "first coding",
+  "res-openai-sora": "first coding",
+  "res-openai-o3mini": "first coding",
+  "res-ai2-tulu3": "end-to-end recoding",
+  "res-qwen25": "end-to-end recoding",
+  "res-amazon-nova": "first coding",
+  "res-ibm-granite": "first coding"
+ },
+ "rules": [
+  {
+   "id": "A1",
+   "row": "R1",
+   "zh": "写明“外部”或“内部”，算写明是否本公司员工；写明“专家”“专业人员”“主题专家”，算写明专业水平。",
+   "en": "Stating that a group is external or internal counts as stating whether its members are the company's own staff; calling them experts, professionals, or subject-matter experts counts as stating their level of expertise."
+  },
+  {
+   "id": "A2",
+   "row": "R2",
+   "zh": "须写明是谁把他们找来的才算：平台或供应商、点名的合作机构、本公司内部的团队或员工、招募、签约、雇用、众包或合同工。只写“外部”“第三方”“专家”，或只写与某类人合作（partnered with、worked with）而没有写怎样找到他们的，不算。",
+   "en": "The document must state who obtained the group: a platform or vendor, a named partner organization, a team or employees inside the company, recruiting, contracting, hiring, crowd work, or contract work. Writing only external, third parties, or experts, or only that the developer partnered or worked with a kind of people, does not state how they were found and does not count."
+  },
+  {
+   "id": "A3",
+   "row": "R3",
+   "zh": "只计明写的人数；致谢里列出的人名不计。",
+   "en": "Only a stated headcount counts; names listed in acknowledgements do not."
+  },
+  {
+   "id": "A4",
+   "row": "R4",
+   "zh": "须有配额、平衡、加权或代表性的明写；只报告分组后各组的人数，不算。",
+   "en": "A quota, balancing, weighting, or a claim of representativeness must be stated; reporting the size of groups after they were formed does not count."
+  },
+  {
+   "id": "A5",
+   "row": "R5",
+   "zh": "关于测试、红队或评估只覆盖英语的说明，算语言局限的自述。",
+   "en": "A statement that testing, red teaming, or the evaluations covered English only counts as a statement of a language limitation."
+  },
+  {
+   "id": "A6",
+   "row": "group",
+   "zh": "每份文件选信息最多的一组；文件把本公司人员与外部人员写在同一句里的，按合起来的那一组记，组名照合起来的写。",
+   "en": "In each document the group with the most information is coded; where one sentence names both the company's own people and outsiders, they are coded as one group and named accordingly."
+  }
+ ],
+ "changes": [
+  {
+   "doc_id": "oai-gpt4o",
+   "row": "R2",
+   "from": "✔",
+   "to": "—",
+   "rule": "A2",
+   "zh": "原文只写与一百多名外部红队测试者合作，没有写他们是怎样找到的。",
+   "en": "The text says only that OpenAI worked with more than 100 external red teamers, not how they were found."
+  },
+  {
+   "doc_id": "meta-llama3",
+   "row": "R2",
+   "from": "✔",
+   "to": "—",
+   "rule": "A2",
+   "zh": "原文只写与内容专家合作进行红队测试，没有写他们是怎样找到的。",
+   "en": "The text says only that Meta partnered with content specialists for red teaming, not how they were found."
+  },
+  {
+   "doc_id": "meta-llama4",
+   "row": "R2",
+   "from": "✔",
+   "to": "—",
+   "rule": "A2",
+   "zh": "原文只写及早与主题专家合作，没有写他们是怎样找到的。",
+   "en": "The text says only that Meta partners early with subject-matter experts, not how they are found."
+  },
+  {
+   "doc_id": "goog-gemma2",
+   "row": "R1",
+   "from": "—",
+   "to": "✔",
+   "rule": "A1",
+   "quote": "Our evaluation methods include structured evaluations and internal red-teaming testing of relevant content policies.",
+   "loc": "Ethics and Safety, Evaluation Approach",
+   "zh": "“内部红队”写明了是本公司的人，与其他文件的记法取得一致。",
+   "en": "Internal red-teaming states that the testers were the company's own people; this aligns the cell with the other documents."
+  },
+  {
+   "doc_id": "goog-gemma3",
+   "row": "R1",
+   "from": "—",
+   "to": "✔",
+   "rule": "A1",
+   "quote": "Our evaluation methods include structured evaluations and internal red-teaming testing of relevant content policies.",
+   "loc": "Ethics and Safety, Evaluation Approach",
+   "zh": "同上。",
+   "en": "As above."
+  },
+  {
+   "doc_id": "meta-llama3",
+   "row": "R5",
+   "from": "—",
+   "to": "✔",
+   "rule": "A5",
+   "quote": "Testing conducted to date has been in English, and has not covered, nor could it cover, all scenarios.",
+   "loc": "Llama 3 Model Card, safety paragraph",
+   "zh": "与 Llama 2、Stable Diffusion 3 两份文件里同类的说明取得一致。",
+   "en": "This aligns the cell with the same kind of statement in the Llama 2 and Stable Diffusion 3 documents."
+  },
+  {
+   "doc_id": "goog-gemma3",
+   "row": "R5",
+   "from": "—",
+   "to": "✔",
+   "rule": "A5",
+   "quote": "A limitation of our evaluations was they included only English language prompts.",
+   "loc": "Ethics and Safety, Evaluation Results",
+   "zh": "同上。",
+   "en": "As above."
+  },
+  {
+   "doc_id": "meta-llama2",
+   "row": "R5",
+   "from": "—",
+   "to": "✔",
+   "rule": "A5",
+   "quote": "To date, all of our red teaming efforts have targeted model outputs in English, but have crucially included non-English prompts and dialogue contexts, as that is a well-known attack vector.",
+   "loc": "p.29, §4.3 Red Teaming",
+   "zh": "通读重编的编码员认为只测英语不是对红队人员偏差的讨论，记 —。按规则五，这类说明算语言局限的自述。",
+   "en": "The coder who read the document end to end did not read the English-only statement as a discussion of bias among the red teamers and marked —. Under rule 5 such a statement counts as a statement of a language limitation."
+  }
+ ],
+ "withdrawn": [
+  {
+   "doc_id": "oai-dalle3",
+   "row": "R2",
+   "from": "✔",
+   "to": "—",
+   "rule": "A2 (version 1)",
+   "zh": "第 1 版以“只有内部与外部红队、没有写怎样取得”改记为 —。盲重编码的编码员按“内部即本公司员工”记 ✔，与手册“雇佣关系（本公司员工、外包合同工）”一致，撤回初裁，按规则二与规则六记 ✔，组名改为“内部与外部红队测试者”。",
+   "en": "Version 1 changed the cell to — on the ground that the text says only that internal and external red teaming took place. The blind coder marked ✔ because internal states that the testers were the company's own staff, which agrees with the codebook (employment relation: the company's own staff or outsourced contract workers). The first-round change is withdrawn; the cell is ✔ under rules 2 and 6, and the group is renamed internal and external red teamers."
+  },
+  {
+   "doc_id": "stab-sd3",
+   "row": "R2",
+   "from": "✔",
+   "to": "—",
+   "rule": "A2 (version 1)",
+   "zh": "理由同上，撤回初裁。",
+   "en": "Withdrawn for the same reason."
+  }
+ ],
+ "relabels": [
+  {
+   "doc_id": "oai-dalle3",
+   "rule": "A6",
+   "from": "外部专家红队测试者（external expert red teamers）",
+   "zh": "内部与外部红队测试者",
+   "en": "Internal and external red teamers",
+   "quote": "We conducted internal and external red teaming of the DALL·E 3 model and system at various points in the development process.",
+   "loc": "p.3 §2.3 External Red Teaming"
+  }
+ ],
+ "reviewed": [
+  {
+   "doc_id": "oai-gpt4",
+   "row": "R2",
+   "kept": "✔",
+   "rule": "A2",
+   "zh": "原文写明开始招募外部专家，属于招募。",
+   "en": "The text states that recruiting external experts began; recruiting is stated."
+  },
+  {
+   "doc_id": "ant-claude3",
+   "row": "R2",
+   "kept": "✔",
+   "rule": "A2",
+   "zh": "原文称他们为众包工作者，属于雇佣关系的名称。",
+   "en": "The text calls them crowdworkers, which names a kind of employment."
+  },
+  {
+   "doc_id": "res-amazon-nova",
+   "row": "R2",
+   "kept": "✔",
+   "rule": "A2",
+   "zh": "所引一句只写第三方，紧接的一句写明由红队公司与专业公司执行。",
+   "en": "The quoted sentence says only third parties; the next sentence names red-teaming firms and specialized firms."
+  },
+  {
+   "doc_id": "oai-o1",
+   "row": "R2",
+   "kept": "✔",
+   "rule": "A2",
+   "zh": "原文写明专家由本公司国家安全团队的一名资深成员找来。",
+   "en": "The text states that the experts were sourced by a senior member of OpenAI's National Security team."
+  },
+  {
+   "doc_id": "oai-gpt5",
+   "row": "R4",
+   "kept": "✔",
+   "rule": "A4",
+   "zh": "原文写明一半按既有红队经验选出、另一半按计算生物学背景选出，属于平衡的明写。",
+   "en": "The text states that half the group was selected for prior red-teaming experience and the other half for computational-biology backgrounds, which states a balance."
+  },
+  {
+   "doc_id": "meta-llama2",
+   "row": "R4",
+   "kept": "✔",
+   "rule": "A4",
+   "zh": "原文写明参与者覆盖多种社会经济、性别、族裔与种族背景，属于代表性声明。",
+   "en": "The text states that participants were representative of a variety of socioeconomic, gender, ethnicity, and racial demographics, a claim of representativeness."
+  },
+  {
+   "doc_id": "ms-phi3",
+   "row": "group",
+   "kept": "N=1",
+   "rule": "codebook §2",
+   "zh": "提供反馈的客户被用来引导模型，算一组人群参照；文件对这组人五格都没有写明。盲重编码的编码员记为没有人群参照。",
+   "en": "Customers whose feedback guided the model count as a population reference; the document states none of the five items about them. The blind coder recorded no population reference."
+  }
+ ]
+}

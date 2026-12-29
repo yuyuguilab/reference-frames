@@ -1,0 +1,72 @@
+doc_id	item	quote	locator
+oai-gpt4v	R1	a group of nearly 200 blind and low vision beta testers	p.2 §2.1.1
+oai-gpt4v	R2	Be My Eyes piloted Be My AI from March to early August 2023 with a group of nearly 200 blind and low vision beta testers to hone the safety and user experience of the product.	p.2 §2.1.1
+oai-gpt4v	R3	nearly 200 blind and low vision beta testers	p.2 §2.1.1
+oai-dalle3	R1	including our work on external expert red teaming, evaluations of key risks	p.1 §1 Introduction
+oai-dalle3	R2	We conducted internal and external red teaming of the DALL·E 3 model and system at various points in the development process.	p.3 §2.3 External Red Teaming
+oai-gpt4o	R1	speaking a total of 45 different languages, and representing geographic backgrounds of 29 different countries	p.3 §3.1 External red teaming
+oai-gpt4o	R3	OpenAI worked with more than 100 external red teamers	p.3 §3.1 External red teaming
+oai-o1	R1	nine experts specializing in RN topics were onboarded to interact with a pre-mitigation model	p.27 §5.6.1
+oai-o1	R2	These experts were sourced by a senior member of OpenAI’s National Security team, and were screened for relevant and diverse industry and government experience.	p.27 §5.6.1
+oai-o1	R3	nine experts specializing in RN topics	p.27 §5.6.1
+res-openai-sora	R1	OpenAI worked with external red teamers located in nine different countries to test Sora, identify weaknesses in the safety mitigations, and give feedback on risks associated with Sora’s new product capabilities.	External Red Teaming 节
+res-openai-sora	R2	Red Teaming Organizations: ScaleAI	Acknowledgements 节
+res-openai-o3mini	R1	we tasked 10 Radiological and Nuclear experts to interact with a pre-mitigation model (i.e., an unreleased model not trained with safety refusals, only used for worst-case scenario testing).	第 19 页，5.5.1 节
+res-openai-o3mini	R2	Experts were sourced by Scale, screened, trained on the Preparedness Framework CBRN risk thresholds (Low, Medium, High, and Critical) and completed a 20-question pre-screening quiz to assess understanding.	第 19 页，5.5.1 节
+res-openai-o3mini	R3	we tasked 10 Radiological and Nuclear experts to interact with a pre-mitigation model (i.e., an unreleased model not trained with safety refusals, only used for worst-case scenario testing).	第 19 页，5.5.1 节
+oai-gpt45	R1	we performed new expert baselining on this evaluation with 19 PhD scientists who have over one year of wet lab experience.	p.13 §4.3.4 ProtocolQA Open-Ended
+oai-gpt45	R3	19 PhD scientists who have over one year of wet lab experience	p.13 §4.3.4 ProtocolQA Open-Ended
+oai-o3o4mini	R1	we performed expert baselining on this evaluation with 19 PhD scientists who have over one year of wet lab experience.	p.14 §4.2.3 ProtocolQA Open-Ended
+oai-o3o4mini	R3	19 PhD scientists who have over one year of wet lab experience	p.14 §4.2.3 ProtocolQA Open-Ended
+oai-gpt5	R1	We also contracted 19 red teamers with a biology field PhD to identify jailbreaks in the API	PDF 第 51 页（页脚 50）§5.3.3.3 API Jailbreaks Bioweaponization Campaign
+oai-gpt5	R2	We also contracted 19 red teamers with a biology field PhD	PDF 第 51 页（页脚 50）§5.3.3.3 API Jailbreaks Bioweaponization Campaign
+oai-gpt5	R3	19 red teamers with a biology field PhD	PDF 第 51 页（页脚 50）§5.3.3.3 API Jailbreaks Bioweaponization Campaign
+oai-gpt5	R4	Half of the group had substantial experience red teaming previous OpenAI models via the API, and the other half were selected for computational biology backgrounds	PDF 第 51 页（页脚 50）§5.3.3.3 API Jailbreaks Bioweaponization Campaign
+oai-gpt4	R1	Participants also typically have ties to English-speaking, Western countries (such as the US, Canada, and the UK).	PDF 第 5 页（页脚 45）§2.1.1
+oai-gpt4	R2	In August 2022, we began recruiting external experts to qualitatively probe, adversarially test, and generally provide feedback on the GPT-4 models.	PDF 第 4 页（页脚 44）§2.1.1
+oai-gpt4	R3	we engaged more than 50 experts to help us gain a more robust understanding of the GPT-4 model and potential deployment risks	PDF 第 2 页（页脚 42）§1.1
+oai-gpt4	R5	Our selection of red teamers introduces some biases, and likely influenced both how red teamers interpreted particular risks as well as how they probed politics, values, and the default behavior of the model.	PDF 第 5 页（页脚 45）§2.1.1
+ms-phi4	R1	we collaborated with the independent AI Red Team (AIRT) at Microsoft	Safety Evaluation and Red-Teaming 节
+ms-phi4	R2	we collaborated with the independent AI Red Team (AIRT) at Microsoft	Safety Evaluation and Red-Teaming 节
+xai-grok	R1	human expert performance on BioLP-Bench is 38.4% and 22.1% on VCT	2.3.2 Results 节
+stab-sd3	R1	Our evaluation methods include structured evaluations and internal and external red-teaming testing for specific, severe harms	Evaluation Approach 节
+stab-sd3	R2	Our evaluation methods include structured evaluations and internal and external red-teaming testing for specific, severe harms	Evaluation Approach 节
+stab-sd3	R5	Testing was conducted primarily in English and may not cover all possible harms.	Evaluation Approach 节
+ant-claude3	R1	as evaluated by a variety of expert and generalist human raters. We also tested with domain experts in finance, law, medicine, STEM, and philosophy	p.12, Section 5.5
+ant-claude3	R2	Crowdworkers saw two Claude responses per turn and choose which is better, using criteria provided by the instructions.	p.12, Section 5.5
+ant-claude3	R5	This approach has its limitations: the signal from human feedback is noisy, and we know the scenarios created by crowdworkers are not fully representative of the scenarios Claude will encounter in real-world usage.	p.12, Section 5.5
+ant-claude4	R1	Initial results from our uplift trial show that novices using Claude Sonnet 4 experienced less uplift compared to the group using Claude Opus 4	p.90, Section 7.2
+ant-claude4	R2	We contracted external participants from SepalAI and Mercor.	p.93, Section 7.2.4.1
+ant-claude4	R3	Groups of 8–10 participants were given up to two days to draft a comprehensive bioweapons acquisition plan.	p.92, Section 7.2.4.1
+ant-claude45	R1	A group of 18 members of Anthropic technical staff (primarily recruited from the top 30 staff members in terms of internal Claude Code usage) spent over 2 hours deliberately evaluating Claude Opus 4.5’s ability to do their own AI R&D tasks.	p.142, Section 7.3.4
+ant-claude45	R2	primarily recruited from the top 30 staff members in terms of internal Claude Code usage	p.142, Section 7.3.4
+ant-claude45	R3	None of the 18 internal survey participants—who were themselves some of the most prolific users of the model in Claude Code—believed it could fully automate an entry-level remote-only research or engineering role.	p.13, Section 1.2.4.1
+ant-latest	R1	Each team paired a PhD scientist with an experienced LLM user and spent 16 hours with an early snapshot of Opus 5.6. On expert teams, the scientist specialized in the scenario’s field; on generalist teams, they did not.	p.20, Section 2.2.4
+ant-latest	R2	We partnered with Frontier Design to evaluate dual-use research capabilities on beneficial proxy tasks, using a helpful, harmless, and honest (HHH) model snapshot.	p.20, Section 2.2.4
+ant-latest	R3	Eight PhD-level chemists were paired with experienced LLM users to develop novel approaches to extract neodymium from mixed rare-earth ore, given a time budget of 16 hours.	p.17, Section 2.2.2
+ant-claude35	R1	Domain experts preferred Claude 3.5 Sonnet over Claude 3 Opus, with win rates as high as 82% in Law, 73% in Finance, and 73% in Philosophy.	p.3, Section 2 (Human Feedback Evaluations)
+goog-gemini15	R1	In Expertise QA, we engage with in-house experts that have formal training and experience in various domains (e.g., history, literature, psychology).	p.35, Section 6.1.7, Expertise QA
+goog-gemini15	R2	We surveyed a panel of in-house experts that were selected for their general ability to reason, write, read, and gauge, asking for their specific expertise.	p.128, Appendix 12.10
+goog-gemini15	R3	These experts (𝑛𝑒 = 57) were asked to formulate questions	p.128, Appendix 12.10
+goog-gemini2	R1	Human red teaming conducted by specialist teams across the policies and desiderata	p.4, Ethics and Safety, Evaluation Approach
+goog-gemini25	R1	In addition to continuing to improve our evaluations, we also leverage expert red teamers to assess the safety profile of our models (see below section).	p.8, Ethics and Safety, Training and Development Evaluation Results
+goog-gemma2	R1	Our evaluation methods include structured evaluations and internal red-teaming testing of relevant content policies.	Ethics and Safety, Evaluation Approach
+goog-gemma2	R2	Our evaluation methods include structured evaluations and internal red-teaming testing of relevant content policies. Red-teaming was conducted by a number of different teams, each with different goals and human evaluation metrics.	Ethics and Safety, Evaluation Approach
+goog-gemma3	R1	Our evaluation methods include structured evaluations and internal red-teaming testing of relevant content policies.	Ethics and Safety, Evaluation Approach
+goog-gemma3	R2	Our evaluation methods include structured evaluations and internal red-teaming testing of relevant content policies. Red-teaming was conducted by a number of different teams, each with different goals and human evaluation metrics.	Ethics and Safety, Evaluation Approach
+goog-gemma3	R5	A limitation of our evaluations was they included only English language prompts.	Ethics and Safety, Evaluation Results
+res-ai2-tulu3	R1	We obtained high quality human-written prompts and responses in these categories from professional instruction-tuning data creators	p.40 §7.3.2 New Evaluation: HREF
+meta-llama2	R1	These teams included over 350 people, including domain experts in cybersecurity, election fraud, social media misinformation, legal, policy, civil rights, ethics, software engineering, machine learning, responsible AI, and creative writing.	第28页，第4.3节 Red Teaming
+meta-llama2	R2	We conducted a series of red teaming with various groups of internal employees, contract workers, and external vendors.	第28页，第4.3节 Red Teaming
+meta-llama2	R3	These teams included over 350 people, including domain experts in cybersecurity, election fraud, social media misinformation, legal, policy, civil rights, ethics, software engineering, machine learning, responsible AI, and creative writing.	第28页，第4.3节 Red Teaming
+meta-llama2	R4	They also included individuals representative of a variety of socioeconomic, gender, ethnicity, and racial demographics.	第28页，第4.3节 Red Teaming
+meta-llama2	R5	To date, all of our red teaming efforts have targeted model outputs in English, but have crucially included non-English prompts and dialogue contexts, as that is a well-known attack vector.	p.29, §4.3 Red Teaming
+meta-llama3	R1	We also partnered with content specialists to perform red teaming exercises assessing potentially violating content while taking account of market specific nuances or experiences.	Child Safety 节
+meta-llama3	R5	Testing conducted to date has been in English, and has not covered, nor could it cover, all scenarios.	Llama 3 Model Card, safety paragraph
+meta-llama3herd	R1	A two-stage study was conducted with 62 internal volunteers. Volunteers were categorized into “expert” (31 subjects) and “novice” (31 subjects) cohorts based on their offensive security experience.	p.47, Section 5.4.5 (Uplift testing for cyber attacks)
+meta-llama3herd	R2	A two-stage study was conducted with 62 internal volunteers.	p.47, Section 5.4.5 (Uplift testing for cyber attacks)
+meta-llama3herd	R3	A two-stage study was conducted with 62 internal volunteers. Volunteers were categorized into “expert” (31 subjects) and “novice” (31 subjects) cohorts	p.47, Section 5.4.5 (Uplift testing for cyber attacks)
+meta-llama4	R1	We partner early with subject-matter experts in critical risk areas to understand how models may lead to unintended harm for society.	Evaluations 节 Red teaming 小节
+mis-small3	R2	We conducted side by side evaluations with an external third-party vendor, on a set of over 1k proprietary coding and generalist prompts.	Human evaluated benchmarks 小节 Note
+res-amazon-nova	R1	We also work with specialized ﬁrms and academics to red team our models for specialized areas such as Cybersecurity and Chemical, Biological, Radiological and Nuclear (CBRN) capabilities.	PDF 第 11 页（页脚页码 8），Test-driven Methodology 小节 Independent Red Teaming Network
+res-amazon-nova	R2	Consistent with our Frontier AI Safety Commitments on ensuring Safe, Secure, and Trustworthy AI, we use a variety of third parties to conduct red teaming against our AI models.	PDF 第 11 页（页脚页码 8），Test-driven Methodology 小节 Independent Red Teaming Network

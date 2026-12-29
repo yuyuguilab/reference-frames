@@ -1,0 +1,61 @@
+doc_id	selection	same_group	item	first_coding	second_coding	final	first_equals_second
+meta-llama3	random sample	False	R1	✔	✔	✔	True
+meta-llama3	random sample	False	R2	✔	—	—	False
+meta-llama3	random sample	False	R3	—	—	—	True
+meta-llama3	random sample	False	R4	—	—	—	True
+meta-llama3	random sample	False	R5	—	—	✔	True
+meta-llama4	random sample	False	R1	✔	✔	✔	True
+meta-llama4	random sample	False	R2	✔	—	—	False
+meta-llama4	random sample	False	R3	—	—	—	True
+meta-llama4	random sample	False	R4	—	—	—	True
+meta-llama4	random sample	False	R5	—	—	—	True
+ms-phi3	random sample	False	R1	—	NA	—	False
+ms-phi3	random sample	False	R2	—	NA	—	False
+ms-phi3	random sample	False	R3	—	NA	—	False
+ms-phi3	random sample	False	R4	—	NA	—	False
+ms-phi3	random sample	False	R5	—	NA	—	False
+ms-phi4	random sample	True	R1	✔	✔	✔	True
+ms-phi4	random sample	True	R2	✔	✔	✔	True
+ms-phi4	random sample	True	R3	—	—	—	True
+ms-phi4	random sample	True	R4	—	—	—	True
+ms-phi4	random sample	True	R5	—	—	—	True
+oai-dalle3	random sample	True	R1	✔	✔	✔	True
+oai-dalle3	random sample	True	R2	✔	✔	✔	True
+oai-dalle3	random sample	True	R3	—	—	—	True
+oai-dalle3	random sample	True	R4	—	—	—	True
+oai-dalle3	random sample	True	R5	—	—	—	True
+oai-gpt45	random sample	True	R1	✔	✔	✔	True
+oai-gpt45	random sample	True	R2	—	—	—	True
+oai-gpt45	random sample	True	R3	✔	✔	✔	True
+oai-gpt45	random sample	True	R4	—	—	—	True
+oai-gpt45	random sample	True	R5	—	—	—	True
+res-openai-o3mini	random sample	True	R1	✔	✔	✔	True
+res-openai-o3mini	random sample	True	R2	✔	✔	✔	True
+res-openai-o3mini	random sample	True	R3	✔	✔	✔	True
+res-openai-o3mini	random sample	True	R4	—	—	—	True
+res-openai-o3mini	random sample	True	R5	—	—	—	True
+res-openai-sora	random sample	False	R1	✔	✔	✔	True
+res-openai-sora	random sample	False	R2	✔	—	✔	False
+res-openai-sora	random sample	False	R3	—	✔	—	False
+res-openai-sora	random sample	False	R4	—	—	—	True
+res-openai-sora	random sample	False	R5	—	—	—	True
+meta-llama2	longest, read end to end		R1	✔	✔	✔	True
+meta-llama2	longest, read end to end		R2	✔	✔	✔	True
+meta-llama2	longest, read end to end		R3	✔	✔	✔	True
+meta-llama2	longest, read end to end		R4	✔	✔	✔	True
+meta-llama2	longest, read end to end		R5	✔	—	✔	False
+meta-llama3herd	longest, read end to end		R1	✔	✔	✔	True
+meta-llama3herd	longest, read end to end		R2	✔	✔	✔	True
+meta-llama3herd	longest, read end to end		R3	✔	✔	✔	True
+meta-llama3herd	longest, read end to end		R4	—	—	—	True
+meta-llama3herd	longest, read end to end		R5	—	—	—	True
+res-ai2-tulu3	longest, read end to end		R1	✔	✔	✔	True
+res-ai2-tulu3	longest, read end to end		R2	—	—	—	True
+res-ai2-tulu3	longest, read end to end		R3	—	—	—	True
+res-ai2-tulu3	longest, read end to end		R4	—	—	—	True
+res-ai2-tulu3	longest, read end to end		R5	—	—	—	True
+res-qwen25	longest, read end to end		R1	—	—	—	True
+res-qwen25	longest, read end to end		R2	—	—	—	True
+res-qwen25	longest, read end to end		R3	—	—	—	True
+res-qwen25	longest, read end to end		R4	—	—	—	True
+res-qwen25	longest, read end to end		R5	—	—	—	True
