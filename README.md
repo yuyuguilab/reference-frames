@@ -40,14 +40,17 @@ Requires [tectonic](https://tectonic-typesetting.dev/). The first run downloads 
 
 ## Cite
 
-A Zenodo DOI will be added here upon first release.
+Yugui Yu. *Measurement and Institutions of Reference Frames in Artificial Intelligence*. Zenodo, v1.0.0. doi:[10.5281/zenodo.25743647](https://doi.org/10.5281/zenodo.25743647) (concept DOI; resolves to the latest version)
 
 ```bibtex
 @article{yu2026referenceframes,
   author  = {Yugui Yu},
   title   = {Measurement and Institutions of Reference Frames in Artificial Intelligence},
   journal = {Zenodo},
-  year    = {2026}
+  year    = {2026},
+  version = {v1.0.0},
+  doi     = {10.5281/zenodo.25743647},
+  url     = {https://doi.org/10.5281/zenodo.25743647}
 }
 ```
 
