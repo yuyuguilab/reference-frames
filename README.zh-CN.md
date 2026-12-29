@@ -40,7 +40,7 @@ tectonic paper.tex      # 英文版
 
 ## 引用方式
 
-Yugui Yu. *Measurement and Institutions of Reference Frames in Artificial Intelligence*. Zenodo, v1.0.0. doi:[10.5281/zenodo.25743647](https://doi.org/10.5281/zenodo.25743647) (concept DOI; resolves to the latest version)
+Yugui Yu. *Measurement and Institutions of Reference Frames in Artificial Intelligence*. Zenodo, v1.0.1. doi:[10.5281/zenodo.25743647](https://doi.org/10.5281/zenodo.25743647) (concept DOI; resolves to the latest version)
 
 ```bibtex
 @article{yu2026referenceframes,
@@ -48,7 +48,7 @@ Yugui Yu. *Measurement and Institutions of Reference Frames in Artificial Intell
   title   = {Measurement and Institutions of Reference Frames in Artificial Intelligence},
   journal = {Zenodo},
   year    = {2026},
-  version = {v1.0.0},
+  version = {v1.0.1},
   doi     = {10.5281/zenodo.25743647},
   url     = {https://doi.org/10.5281/zenodo.25743647}
 }
